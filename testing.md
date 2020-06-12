@@ -4,4 +4,4 @@ this should be a list
 2. second thing
    1. a sub thing
    4. another
-      more nesting!
+      - more nesting!
